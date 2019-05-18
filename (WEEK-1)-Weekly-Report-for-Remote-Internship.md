@@ -12,4 +12,4 @@
 
 **Technical Learnings**: Progressing in HTML, CSS and JavaScript and Building up my knowledge on coding.
 
-**Behavioural Learnings**: Understood the importance and benefits of Open source software. I've improved my technical learning through new subjects. Communicating with co-interns and mentors for ideas and issues is a new experience.
+**Behavioural Learnings**: Understood the importance and benefits of Open source software. I've improved my clarity in processing these new concepts by communicating with mentors and co-interns.
