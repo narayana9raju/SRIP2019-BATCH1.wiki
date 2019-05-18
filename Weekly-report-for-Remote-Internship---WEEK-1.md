@@ -2,6 +2,8 @@
 
 **Mentor Names**: Mr. Niranjan, Mr. Ayush Agarwal
 
+**Week of the Internship**: 1
+
 **Activities**: I've recently learnt HTML and CSS to work initially on the background of the web page and understood the experiment from the provided content and references.
 
 **Issues/Challenges**: Not being familiar with programming, it took me a while to go through the subject at once. Working on my progress to be on par with others.
